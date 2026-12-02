@@ -1,0 +1,43 @@
+# Private dataset, annotations and imported photos
+/data/
+/src/labellar/
+
+# Generated results and previews can contain dataset photos
+/outputs/
+/tight_previews/
+/tmp/
+/runs/
+
+# Generated reports can embed dataset photos
+/Project_Report_*.docx
+/Project_Report_*.pdf
+/DIP_Face_Detection_Report_*.docx
+/DIP_Face_Detection_Report_*.pdf
+
+# Local archives may contain a copy of the dataset
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local credentials and OS/editor files
+.env
+.env.*
+!.env.example
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+flowchart TD
+    A[Consent and image collection] --> B[Manual face annotation]
+    B --> C[Original images]
+    C --> D1[Brightness and contrast]
+    C --> D2[Manual histogram equalization]
+    C --> D3[CLAHE]
+    C --> E1[Haar face detector]
+    C --> E2[YOLO face detector]
+    D1 --> E1
+    D1 --> E2
+    D2 --> E1
+    D2 --> E2
+    D3 --> E1
+    D3 --> E2
+    E1 --> F[IoU matching and metrics]
+    E2 --> F
+    F --> G[Tables, figures, discussion, report]
